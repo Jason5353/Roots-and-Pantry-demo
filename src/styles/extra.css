@@ -4,6 +4,8 @@
 /* demo banner */
 .banner { background: var(--ink); color: #fff; text-align: center; font-size: 14px; padding: 7px 12px; line-height: 1.4 }
 .banner b { color: var(--yolk) }
+.banner a { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap }
+.banner a:hover { color: var(--yolk) }
 
 /* header: same fonts as the family site, a little bigger, with a soft drop shadow; shrinks on scroll */
 header.site .wrap { height: 84px; transition: height .25s ease }
